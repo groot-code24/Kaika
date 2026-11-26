@@ -1,0 +1,22 @@
+{
+  "name": "@kaika/ml",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Kaika features, cycle model and engine. Pure TypeScript, runs in Node. Mirrors tools/ml-python.",
+  "exports": {
+    ".": "./src/index.ts"
+  },
+  "scripts": {
+    "typecheck": "tsc -p tsconfig.json",
+    "lint": "eslint .",
+    "test": "vitest run",
+    "test:parity": "vitest run test/parity.test.ts"
+  },
+  "dependencies": {
+    "@kaika/core": "workspace:*"
+  },
+  "devDependencies": {
+    "vitest": "^5.1.2"
+  }
+}

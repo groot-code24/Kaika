@@ -1,41 +1,36 @@
-# Learn more https://docs.github.com/en/get-started/getting-started-with-git/ignoring-files
-
-# dependencies
+# dependencies and tool caches
 node_modules/
+.turbo/
+coverage/
+*.tsbuildinfo
+__pycache__/
 
 # Expo
 .expo/
 dist/
 web-build/
 expo-env.d.ts
+.metro-health-check*
 
-# Native
+# generated native folders (Continuous Native Generation)
+ios/
+android/
 .kotlin/
-*.orig.*
+
+# signing keys and credentials: never commit
 *.jks
 *.p8
 *.p12
 *.key
-*.mobileprovision
-
-# Metro
-.metro-health-check*
-
-# debug
-npm-debug.*
-yarn-debug.*
-yarn-error.*
-
-# macOS
-.DS_Store
 *.pem
+*.mobileprovision
+credentials.json
 
-# local env files
-.env*.local
+# env files: only the examples are committed
+.env*
+!.env.example
 
-# typescript
-*.tsbuildinfo
-
-# generated native folders
-/ios
-/android
+# logs and OS files
+*.log
+.DS_Store
+*.orig.*
